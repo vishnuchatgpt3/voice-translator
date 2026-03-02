@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+venv/
+env/
+ENV/
+.venv
+virtualenv/
+__pycache__/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.pytest_cache/
+.coverage
+
+# Misc
+dist-ssr/
+*.local
+node_modules/
+.pnpm-debug.log*
+lerna-debug.log*
